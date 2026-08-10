@@ -53,6 +53,7 @@ export type Atendimento = {
   linha: string | null;
   equipamento_id: number | null;
   equipamento: string | null;
+  tag: string | null;
   criticidade: number | null;
   categoria_falha: string | null;
   modo_falha: string | null;
@@ -69,6 +70,7 @@ export type Atendimento = {
   tecnicos: string | null;
   qtd_tecnicos: number;
 };
+
 
 export type PendenciaAberta = {
   id: string;
